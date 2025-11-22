@@ -19,7 +19,7 @@
 
 
 # 📫 Let's Connect
-- ✉️ Email: *abdulkarimabbas088@gmail.com*
+- ✉️ Email: *dulabflitchen@gmail.com*
   
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Flitchen&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
