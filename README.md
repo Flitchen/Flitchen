@@ -9,7 +9,7 @@
 
 
 # 📫 Let's Connect
-- 🌐 Portfolio: *https://flitchen.dev*
+- 🌐 Portfolio: *https://abdulkarimhassan.me*
 - ✉️ Email: *abdulkarimabbas088@gmail.com*
   
 # 📊 GitHub Stats:
